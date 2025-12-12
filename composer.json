@@ -1,0 +1,14 @@
+{
+    "name": "movies-service/api",
+    "description": "CRUD de películas con PHP y PostgreSQL",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Config\\": "config/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}
